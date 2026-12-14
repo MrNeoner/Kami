@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+KAMI_Setup.exe
+notes.json
+config.json
+.kami_write_test
